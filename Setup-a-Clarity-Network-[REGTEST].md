@@ -1,5 +1,3 @@
-# Setup a Clarity Network [REGTEST]
-
 > Running a two-validator regtest network
 
 This guide walks through starting a local Clarity network with two seed validators. It's intended for development and testing — nothing here is appropriate for a production validator.
